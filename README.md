@@ -7,7 +7,7 @@
 Tested with NodeBB 4.17.4 and `nodebb-plugin-markdown` 13.3.1.
 
 1. Clone this repository and run `npm pack` in its root directory.
-2. From the NodeBB directory, run `npm install /path/to/nodebb-plugin-math-1.1.0.tgz` using the archive you just created.
+2. From the NodeBB directory, run `npm install /path/to/nodebb-plugin-math-1.2.0.tgz` using the archive you just created.
 3. Enable Markdown and MathJax for NodeBB. Disable any other copy of the math plugin or custom MathJax scripts to avoid loading two renderers.
 4. Rebuild NodeBB and restart all workers. Verify a post in both the composer preview and the topic view.
 
@@ -36,7 +36,9 @@ The plugin numbers theorems, definitions, propositions, lemmas, corollaries, exa
 - [static/typeset.js](static/typeset.js) configures MathJax, numbering, dynamic previews, SVG on desktop and CHTML on mobile.
 - [static/theorems.css](static/theorems.css) styles the theorem environments.
 
-The plugin works independently of any importer. For compatibility with existing IP.Board imports, posts marked with `ipboardId` are treated as Markdown-escaped TeX. Previews and chats without post metadata use a syntax heuristic.
+## Upgrading from an escaped import
+
+Version 1.2 reads the same TeX syntax in posts, previews and chats. It does not look up import metadata. If an earlier converter stored doubled command backslashes, migrate those equations before switching renderers. Back up the database and compare with the original import to preserve later edits. A global replacement would damage code examples and genuine TeX line breaks.
 
 ## Bundled assets
 

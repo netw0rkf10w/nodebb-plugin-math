@@ -15,10 +15,6 @@
       "method": "links"
     },
     {
-      "hook": "filter:markdown.beforeParse",
-      "method": "source"
-    },
-    {
       "hook": "action:markdown.updateParserRules",
       "method": "markdown"
     }
