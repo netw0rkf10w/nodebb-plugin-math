@@ -1,0 +1,118 @@
+/* .theorem, .definition {
+  margin: 0 0 1em 0;
+} */
+
+.theorem p,
+.definition p,
+.proposition p,
+.lemma p,
+.corollary p,
+.example p,
+.problem p,
+.remark p,
+.proof p,
+.solution p
+{
+  display: inline;
+}
+
+.theorem figcaption,
+.definition figcaption,
+.proposition figcaption,
+.lemma figcaption,
+.corollary figcaption,
+.example figcaption,
+.remark figcaption,
+.problem figcaption
+{
+  display: inline;
+  font-style: normal;
+  font-weight: bold;
+}
+
+.theorem figcaption::after,
+.definition figcaption::after,
+.proposition figcaption::after,
+.lemma figcaption::after,
+.corollary figcaption::after,
+.example figcaption::after,
+.remark figcaption::after,
+.proof figcaption::after,
+.problem figcaption::after,
+.solution figcaption::after
+{
+  content: ". ";
+}
+
+.theorem, .definition, .proposition {
+  display: block;
+  margin: 10px 0 10px 0;
+  border-left: 3px solid;
+  padding:10px 10px 10px 20px;
+}
+
+.lemma, .corollary, .example, .remark, .problem {
+  /* display: block; */
+  margin: 10px 0 10px 0;
+  /* border-left: 6px solid; */
+  padding:10px 10px 10px 20px;
+}
+
+.theorem,
+.proposition {
+  font-style: italic;
+  background-color: #e7f5fd;
+  border-color: #14a4e6;
+}
+
+.definition {
+  font-style: normal;
+  background-color: #FFF5E0;
+  border-color: darkorange;
+}
+
+.corollary {
+  display: block;
+  border-left: 3px solid;
+  font-style: italic;
+  background-color: #F4F4F4;
+  border-color: gray;
+}
+
+.lemma {
+  display: block;
+  border-left: 3px solid;
+  font-style: italic;
+  background-color: #F4F4F4;
+  border-color: gray;
+}
+
+
+/* Proof */
+.proof, .solution {
+  margin: 0px 0 10px 0;
+  padding:0px 0px 10px 20px;
+}
+
+/* * black square: \25FC, big square: \25A2 */
+.proof:after, .solution:after {
+  content: "\2610";
+  float:right;
+}
+
+/* .proof:after{
+  content: "";
+  position:absolute;
+  right:0px;
+  bottom:0px;
+  width:40px;
+  height:40px;
+  background-color:#000;
+} */
+
+.proof figcaption, .solution figcaption
+{
+  display: inline;
+  font-style: italic;
+  font-weight: normal;
+}

@@ -1,0 +1,26 @@
+{
+  "id": "nodebb-plugin-math",
+  "name": "MathJax for NodeBB",
+  "library": "./library.js",
+  "staticDirs": {
+    "math": "./static"
+  },
+  "hooks": [
+    {
+      "hook": "filter:scripts.get",
+      "method": "scripts"
+    },
+    {
+      "hook": "filter:meta.getLinkTags",
+      "method": "links"
+    },
+    {
+      "hook": "filter:markdown.beforeParse",
+      "method": "source"
+    },
+    {
+      "hook": "action:markdown.updateParserRules",
+      "method": "markdown"
+    }
+  ]
+}
